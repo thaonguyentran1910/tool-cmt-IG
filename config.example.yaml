@@ -1,0 +1,30 @@
+# Copy file này thành config.yaml và điền thông tin của bạn.
+# KHÔNG commit file config.yaml (đã có trong .gitignore).
+
+# Profile nghệ sĩ (tài khoản cần comment vào)
+artist:
+  profile_url: "https://www.instagram.com/srchafreen/"
+  # Số bài gần nhất sẽ comment (1 = chỉ bài mới nhất)
+  posts_to_comment: 1
+
+# Danh sách tài khoản dùng để comment (username + password)
+accounts:
+  - username: "tai_khoan_cmt_1"
+    password: "mat_khau_1"
+  - username: "tai_khoan_cmt_2"
+    password: "mat_khau_2"
+
+# Nội dung comment: mỗi tài khoản sẽ chọn ngẫu nhiên 1 trong các câu
+comments:
+  - "🔥🔥🔥"
+  - "Hay quá!"
+  - "Support!"
+
+# Cài đặt tránh bị Instagram phát hiện
+settings:
+  # Giây chờ giữa mỗi tài khoản (nên >= 30)
+  delay_between_accounts: 45
+  # Giây chờ trước khi comment (sau khi login)
+  delay_before_comment: 10
+  # Thư mục lưu session (đăng nhập 1 lần, lần sau dùng lại)
+  session_folder: "sessions"

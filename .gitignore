@@ -1,0 +1,7 @@
+config.yaml
+sessions/
+*.json
+__pycache__/
+.env
+.venv/
+venv/
